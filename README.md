@@ -1,4 +1,4 @@
-# Shahif A - Full-Stack DevOps & Backend Java Developer Portfolio
+# Shahif A - DevOps & Backend Java Developer Portfolio
 
 ## Project Overview
 
